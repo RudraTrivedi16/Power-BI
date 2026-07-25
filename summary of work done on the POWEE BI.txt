@@ -1,0 +1,15 @@
+This a quick summary on the Power Query done in the project. This will show the depth of knowledge on the different method used in the Power Query.
+
+First, I have added the table using the web (https://en.wikipedia.org/wiki/Economy_of_India) and received the table on GDP.
+
+Then I have changed the header/title of the columns for more suitable and user-friendly names.
+
+Next steps shows that I have focused on reducing the error by changing blank and null space to column data appropriate name.
+
+Then I added three more excel files using combine query which made the whole 3 files in single query.
+
+Here, I have used trim, uppercase and other functions. On top of that I have created other columns to show a good idea on the custom column function. Date extraction, Month, quarter and year show a good grasp on the date function and how to extract them.
+
+This is a good place to show importance of different function done on the sales (2) table.
+
+And I also added a singular table which is just a normal task.
