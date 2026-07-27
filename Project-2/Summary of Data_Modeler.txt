@@ -1,0 +1,10 @@
+This project focuses on the 2 different relationship types Star Schema and Snowflakes Schema.
+
+There are total 2 powerBI projects each focused on the one schema and the outcome of that schema on matrix table.
+
+Star schema is the usual type and PowerBI even detects itself for the star schema. It is simple in nature and teaches how the things work in easier way.
+
+While Snowflakes schema is different as first we have to create tables and other tables to use the data of other table.
+
+Those subtables are made from the reference of the original table and they connect internally and finally to the main table to receive the main matrix table.
+
